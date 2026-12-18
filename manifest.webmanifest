@@ -1,0 +1,10 @@
+{
+  "name": "YASDREAM AI VIDEO",
+  "short_name": "YASDREAM AI",
+  "description": "Studio kreatif video AI YASDREAM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#120e14",
+  "theme_color": "#171018",
+  "icons": []
+}
